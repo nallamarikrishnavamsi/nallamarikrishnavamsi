@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,100:0891B2&height=200&section=header&text=Nallamari%20Krishna%20Vamsi&fontSize=36&fontColor=FFFFFF&fontAlignY=36&desc=M.Tech%20CSE%20%40%20IIT%20Kharagpur&descAlignY=58&descSize=19" alt="Nallamari Krishna Vamsi | IIT Kharagpur" />
@@ -41,6 +42,7 @@ I am an M.Tech student in Computer Science and Engineering at IIT Kharagpur, int
 ## Experience & Leadership
 
 - **Teaching Assistant | IIT Kharagpur** (July 2026 – November 2026; from January 2027): Mentored 70+ students in weekly Programming and Data Structures labs, supporting C programming, debugging, algorithms and assignment evaluation.
+
 - **CuriousClue | Cynosure 2025:** Helped coordinate an aptitude-based event at the National Technical Fest, Sri Venkateswara University College of Engineering, Tirupati, managing 500+ students.
 
 ## Certifications
@@ -67,7 +69,6 @@ Machine Learning · Deep Learning · Natural Language Processing · Artificial I
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-334155?style=for-the-badge)
 
 **NLP & Generative AI**
@@ -92,7 +93,9 @@ Machine Learning · Deep Learning · Natural Language Processing · Artificial I
 ## GitHub Analytics
 
 <div align="center">
+
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nallamarikrishnavamsi&show_icons=true&count_private=false&hide=stars&theme=github_dark&hide_border=true&title_color=67E8F9&icon_color=22D3EE" alt="GitHub statistics" />
+
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nallamarikrishnavamsi&layout=compact&theme=github_dark&hide_border=true&title_color=67E8F9" alt="Repository language statistics" />
 
 </div>
@@ -101,7 +104,7 @@ Machine Learning · Deep Learning · Natural Language Processing · Artificial I
 
 Feel free to reach out to discuss AI, machine learning, software engineering or project collaborations.
 
-- Email: [nallamarikrishnavamsi1@gmail.com](mailto:nallamarikrishnavamsi1@gmail.com)
-- Coding profile: [LeetCode](https://leetcode.com/u/nallamari_krishna_vamsi/)
+- **Email:** [nallamarikrishnavamsi1@gmail.com](mailto:nallamarikrishnavamsi1@gmail.com)
+- **Coding Profiles:** [LeetCode](https://leetcode.com/u/nallamari_krishna_vamsi/) | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/nallamarikrj8lp)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,100:0891B2&height=100&section=footer" alt="" />
